@@ -21,6 +21,13 @@
     "repo": "vinzent03/obsidian-git"
   },
   {
+    "id": "obsidian-kanban-archiver",
+    "name": "Obsidian Kanban Archiver",
+    "author": "Starsha",
+    "description": "An archiver plugin for Obsidian Kanban boards.",
+    "repo": "eiger3970/obsidian-kanban-archiver"
+  },
+  {
     "id": "url-into-selection",
     "name": "Paste URL into selection",
     "author": "denolehov",
